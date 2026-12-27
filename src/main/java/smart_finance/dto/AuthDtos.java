@@ -42,4 +42,10 @@ public final class AuthDtos {
             String name,
             String email
     ) {}
+
+    public record RegisterResponse(
+            Long id,
+            String name,
+            String email
+    ) {}
 }
